@@ -1,5 +1,11 @@
 Deutsche Fan-Übersetzung für Rune Factory 4 (Europe) auf dem Nintendo 3DS.
 
+## Hintergrund
+
+Da ich kein Englisch kann, habe ich mit Unterstützung der KI Claude nach rund drei Jahren Arbeit endlich dieses Spiel übersetzen können. Der Nintendo 3DS ist für mich die perfekte Konsole, weshalb ich nie darüber nachgedacht habe, sie zu ersetzen. Dadurch war es ein stetiger Wunsch, dieses Spiel endlich auf Deutsch spielen zu können.
+
+Mit dieser Übersetzung möchte ich das Spiel nun auch anderen deutschsprachigen Spielern zugänglich machen. Die Übersetzung ist ein Fanprojekt und stellt die endgültige Version dar.
+
 ## Inhalt
 
 Diese Veröffentlichung enthält den fertigen `luma`-Ordner für die europäische Titel-ID `000400000014A700`.
